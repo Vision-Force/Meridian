@@ -135,6 +135,6 @@ Anything else: [contact@visionforceofficial.com](mailto:contact@visionforceoffic
   <img src="https://raw.githubusercontent.com/Vision-Force/.github/main/profile/repository/Meridian/assets/divider.svg" width="100%" alt="">
   <br>
   <sub>Vision Force Studio &middot; <a href="https://visionforceofficial.com">visionforceofficial.com</a></sub>
-  <sub>Meridian &middot; <a href="https://github.com/Vision-Force/Meridian/releases/tag/v2.0.196">v2.0.196</a></sub>
+  <sub>Meridian &middot; <a href="https://github.com/Vision-Force/Meridian/releases/tag/v2.0.197">v2.0.197</a></sub>
 </div>
  
